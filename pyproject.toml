@@ -1,0 +1,10 @@
+[project]
+name = "pm-system"
+version = "1.0.0"
+description = "A lightweight local project management system."
+authors = [
+    { name = "Zachary" }
+]
+dependencies = [
+    "Django==3.2.5"
+]
